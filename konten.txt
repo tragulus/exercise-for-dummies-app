@@ -1,0 +1,406 @@
+versi: 1
+===
+rutinitas: Calisthenics pemula
+nama_en: Beginner calisthenics
+ket: Mulai dari yang paling ringan. Usaha 5-6 dari 10.
+ket_en: Start with the easiest. Effort 5-6 out of 10.
+putaran: 2
+jeda: 10
+antar: 60
+awal: Jalan di tempat | Putar lengan
+isi: Incline push-up 6 | Sit-to-stand 8 | Dead bug 4 | Glute bridge 10 | Seated knee lift 4 | Calf raise 12
+===
+rutinitas: Bangun pagi
+nama_en: Morning wake-up
+ket: Lemaskan badan setelah bangun tidur.
+ket_en: Loosen up after waking.
+jeda: 6
+isi: Miring leher | Condong samping | Buka dada | Bungkuk lalu raih ke atas 5 | Duduk ke tumit 4
+===
+rutinitas: Rehat meja kerja
+nama_en: Desk break
+ket: Jeda singkat di sela kerja, tanpa matras.
+ket_en: A short break from work, no mat needed.
+jeda: 6
+isi: Miring leher | Raih ke atas sambil duduk | Putar badan duduk | Buka dada 6 | Condong di meja | Betis di dinding
+===
+rutinitas: Pemanasan dinamis
+nama_en: Dynamic warm-up
+ket: Siapkan sendi sebelum olahraga atau jalan pagi.
+ket_en: Get your joints ready before exercise or a walk.
+jeda: 6
+isi: Jalan di tempat | Putar lengan | Buka dada 6 | Jongkok lalu raih ke atas 8 | Mundur lalu raih ke atas 4 | Bungkuk lalu raih ke atas 4
+===
+rutinitas: Sebelum tidur
+nama_en: Before bed
+ket: Gerakan lantai yang pelan dan tenang.
+ket_en: Slow, quiet moves on the floor.
+jeda: 6
+isi: Lipat ke depan duduk 3 | Duduk ke tumit 4 | Angkat dada telungkup 3 | Angkat kaki berbaring | Peluk lutut 3
+===
+nama: Incline push-up
+area: atas
+sampul: bawah
+dosis: 6-10x
+isyarat: Tangan di meja, badan lurus dari kepala sampai tumit
+isyarat_en: Hands on the table, body straight from head to heels
+kamera: samping
+alat: meja
+ulang: 8
+tetap: jangkar=kaki y=0.142 z=0 telapak=42 buka=1 pinggul=0 lutut=0 leher=-4 kepala=-4
+tetap: tangan_x=0.27 tangan_y=0.835 tangan_z=1.16 siku_arah=50 telapaktangan=datar
+pose atas: badan=39
+pose bawah: badan=52
+alur: atas | bawah 2 "Turun / Lower" | bawah 0.5 "Tahan / Hold" | atas 1.5 "Dorong / Push" | atas 0.5 "Siap / Ready"
+===
+nama: Sit-to-stand
+area: kaki
+sampul: angkat
+dosis: 8-12x
+isyarat: Condongkan badan, berdiri tanpa ayunan, duduk perlahan
+isyarat_en: Lean forward, stand without swinging, sit down slowly
+kamera: samping
+alat: kursi
+ulang: 10
+tetap: kaki_x=0.13 kaki_y=0.0715 kaki_z=0 telapak=0 rentang=4 siku=6 buka=5
+pose duduk: y=0.588 z=-0.36 badan=2 pinggang=0 leher=0 bahu=78
+pose condong: y=0.598 z=-0.35 badan=38 pinggang=4 leher=-14 bahu=112
+pose angkat: y=0.71 z=-0.23 badan=36 pinggang=3 leher=-14 bahu=108
+pose berdiri: y=0.918 z=0 badan=0 pinggang=0 leher=0 bahu=12
+alur: duduk | condong 0.8 "Condong / Lean" | angkat 0.6 "Berdiri / Stand" | berdiri 1 "Berdiri / Stand" | berdiri 0.6 "Tegak / Tall" | angkat 1 "Duduk perlahan / Sit slowly" | condong 0.8 "Duduk perlahan / Sit slowly" | duduk 0.8 "Duduk / Sit" | duduk 0.4 "Siap / Ready"
+===
+nama: Dead bug
+area: inti
+sampul: satu
+dosis: 4-6x per sisi
+dosis_en: 4-6x per side
+isyarat: Punggung bawah menempel lantai, tangan dan kaki berlawanan
+isyarat_en: Keep your lower back on the floor, move opposite arm and leg
+kamera: samping
+alat: matras
+ulang: 5
+tetap: y=0.097 z=0 badan=-90 pinggang=0 leher=-10 kepala=12 buka=4 rentang=6 siku=4 kakibebas=1 telapak=0
+pose siap: pinggul_ka=90 lutut_ka=90 pinggul_ki=90 lutut_ki=90 bahu_ka=90 bahu_ki=90
+pose satu: pinggul_ka=90 lutut_ka=90 pinggul_ki=16 lutut_ki=8 bahu_ka=162 bahu_ki=90
+pose dua: pinggul_ka=16 lutut_ka=8 pinggul_ki=90 lutut_ki=90 bahu_ka=90 bahu_ki=162
+alur: siap | satu 2 "Julurkan / Reach" | satu 0.7 "Tahan / Hold" | siap 1.5 "Kembali / Return" | dua 2 "Ganti sisi / Switch sides" | dua 0.7 "Tahan / Hold" | siap 1.5 "Kembali / Return"
+===
+nama: Glute bridge
+area: kaki
+sampul: atas
+dosis: 10-15x
+isyarat: Angkat pinggul sampai bahu, pinggul, dan lutut segaris
+isyarat_en: Lift your hips until shoulders, hips and knees line up
+kamera: samping
+alat: matras
+ulang: 12
+tetap: jangkar=bahu y=0.116 z=-0.45 kaki_x=0.13 kaki_y=0.0715 kaki_z=0.34 telapak=0 buka=4
+tetap: tangan_x=0.34 tangan_y=0.079 tangan_z=0.02 siku_arah=10 telapaktangan=datar
+pose bawah: badan=-90 dada=0 leher=-8 kepala=9
+pose atas: badan=-117 dada=2 leher=23 kepala=3
+alur: bawah | atas 2 "Angkat / Lift" | atas 1 "Tahan / Hold" | bawah 2 "Turun / Lower" | bawah 0.5 "Siap / Ready"
+===
+nama: Seated knee lift
+area: inti
+sampul: kanan
+dosis: 4-6x per sisi
+dosis_en: 4-6x per side
+isyarat: Tangan di samping pinggul, kaki lurus, angkat satu kaki, tahan 2 detik
+isyarat_en: Hands beside your hips, legs long, lift one leg, hold for 2 seconds
+kamera: samping
+alat: matras
+ulang: 5
+tetap: y=0.137 z=0 badan=-16 pinggang=3 leher=9 buka=4 kakibebas=1 telapak=0
+tetap: tangan_x=0.30 tangan_y=0.07 tangan_z=-0.16 siku_arah=80 telapaktangan=datar
+pose siap: pinggul_ka=70.5 lutut_ka=1 pinggul_ki=70.5 lutut_ki=1
+pose kanan: pinggul_ka=106 lutut_ka=42 pinggul_ki=70.5 lutut_ki=1
+pose kiri: pinggul_ka=70.5 lutut_ka=1 pinggul_ki=106 lutut_ki=42
+alur: siap | kanan 1.2 "Angkat kanan / Lift right" | kanan 2 "Tahan / Hold" | siap 1.2 "Turun / Lower" | kiri 1.2 "Angkat kiri / Lift left" | kiri 2 "Tahan / Hold" | siap 1.2 "Turun / Lower"
+===
+nama: Calf raise
+area: kaki
+sampul: atas
+dosis: 12-20x
+isyarat: Berpegangan, tumit naik, ujung kaki tetap menapak
+isyarat_en: Hold on for support, heels up, toes stay down
+kamera: samping
+alat: dinding
+ulang: 15
+tetap: jangkar=kaki badan=0 pinggul=0 lutut=0 buka=2
+tetap: tangan_x=0.20 tangan_z=0.415 siku_arah=70 telapaktangan=dinding
+pose bawah: y=0.0715 z=0 telapak=0 tangan_y=1.20
+pose atas: y=0.128 z=0.0526 telapak=32 tangan_y=1.20
+alur: bawah | atas 1.5 "Naik / Raise" | atas 1 "Tahan / Hold" | bawah 2 "Turun / Lower" | bawah 0.4 "Siap / Ready"
+===
+nama: Jalan di tempat
+nama_en: March in place
+area: hangat
+sampul: kanan
+dosis: 1 menit
+dosis_en: 1 minute
+isyarat: Angkat lutut bergantian, ayunkan lengan
+isyarat_en: Lift your knees in turn and swing your arms
+kamera: samping
+detik: 60
+tetap: y=0.918 z=0 badan=2 kaki_x=0.11 buka=2 rentang=6 siku=80
+pose siap: kaki_y_ka=0.0715 kaki_z_ka=0 telapak_ka=0 kaki_y_ki=0.0715 kaki_z_ki=0 telapak_ki=0 bahu_ka=0 bahu_ki=0
+pose kanan: kaki_y_ka=0.27 kaki_z_ka=0.19 telapak_ka=12 kaki_y_ki=0.0715 kaki_z_ki=0 telapak_ki=0 bahu_ka=-28 bahu_ki=32
+pose kiri: kaki_y_ka=0.0715 kaki_z_ka=0 telapak_ka=0 kaki_y_ki=0.27 kaki_z_ki=0.19 telapak_ki=12 bahu_ka=32 bahu_ki=-28
+alur: siap | kanan 0.35 "Jalan / March" | siap 0.35 "Jalan / March" | kiri 0.35 "Jalan / March" | siap 0.35 "Jalan / March"
+===
+nama: Putar lengan
+nama_en: Arm circles
+area: hangat
+sampul: awal
+dosis: 1 menit
+dosis_en: 1 minute
+isyarat: Lengan ke samping, buat lingkaran, ganti arah
+isyarat_en: Arms out to the sides, draw circles, then change direction
+kamera: serong
+detik: 60
+irama: rata
+tetap: y=0.918 z=0 badan=0 kaki_x=0.13 kaki_y=0.0715 kaki_z=0 telapak=0 buka=2 rentang=68 siku=4
+pose awal: bahu=90
+pose putar: bahu=1890
+alur: awal | putar 10 "Mundur / Backward" | awal 10 "Maju / Forward"
+===
+nama: Buka dada
+nama_en: Chest opener
+area: hangat
+sampul: buka
+dosis: 8x
+dosis_en: 8x
+isyarat: Lengan ke depan, lalu buka lebar sambil membusungkan dada
+isyarat_en: Arms in front, then open wide and lift your chest
+kamera: serong
+ulang: 8
+tetap: y=0.918 z=0 badan=0 kaki_x=0.13 kaki_y=0.0715 kaki_z=0 telapak=0 buka=2 bahu=90 siku=4
+pose rapat: rentang=2 dada=4 leher=0
+pose buka: rentang=92 dada=-9 leher=4
+alur: rapat | buka 1.5 "Buka / Open" | buka 1 "Tahan / Hold" | rapat 1.5 "Rapat / Close"
+===
+nama: Jongkok lalu raih ke atas
+nama_en: Squat to reach
+area: hangat
+sampul: bawah
+dosis: 8x
+dosis_en: 8x
+isyarat: Jongkok dengan tumit menapak, berdiri sambil meraih ke atas
+isyarat_en: Squat with heels down, then stand and reach up
+kamera: samping
+ulang: 8
+tetap: kaki_x=0.16 kaki_y=0.0715 kaki_z=0 telapak=0 buka=6 rentang=5 siku=6
+pose atas: y=0.915 z=0 badan=0 leher=-4 bahu=172
+pose bawah: y=0.50 z=-0.25 badan=38 leher=-16 bahu=62
+alur: atas | bawah 2 "Jongkok / Squat" | atas 1.5 "Raih / Reach" | atas 0.7 "Tahan / Hold"
+===
+nama: Mundur lalu raih ke atas
+nama_en: Step back and reach
+area: hangat
+sampul: kanan
+dosis: 5x per sisi
+dosis_en: 5x per side
+isyarat: Satu kaki mundur, kedua lengan meraih ke atas
+isyarat_en: Step one foot back while both arms reach up
+kamera: samping
+ulang: 5
+tetap: kaki_x=0.12 kaki_y=0.0715 buka=2 rentang=6 siku=5
+pose siap: y=0.918 z=0 badan=0 pinggang=0 dada=0 leher=0 bahu=5 kaki_z_ka=0 telapak_ka=0 kaki_z_ki=0 telapak_ki=0
+pose kanan: y=0.85 z=-0.13 badan=2 pinggang=-6 dada=-6 leher=-4 bahu=172 kaki_z_ka=-0.46 telapak_ka=32 kaki_z_ki=0 telapak_ki=0
+pose kiri: y=0.85 z=-0.13 badan=2 pinggang=-6 dada=-6 leher=-4 bahu=172 kaki_z_ka=0 telapak_ka=0 kaki_z_ki=-0.46 telapak_ki=32
+alur: siap | kanan 1.5 "Kanan mundur / Right back" | kanan 1 "Tahan / Hold" | siap 1.2 "Kembali / Return" | kiri 1.5 "Kiri mundur / Left back" | kiri 1 "Tahan / Hold" | siap 1.2 "Kembali / Return"
+===
+nama: Bungkuk lalu raih ke atas
+nama_en: Toe touch to reach
+area: hangat
+sampul: bawah
+dosis: 6x
+dosis_en: 6x
+isyarat: Bungkuk pelan dengan lutut sedikit ditekuk, lalu gulung naik dan raih ke atas
+isyarat_en: Fold slowly with soft knees, then roll up and reach
+kamera: samping
+ulang: 6
+tetap: kaki_x=0.13 kaki_y=0.0715 kaki_z=0 telapak=0 buka=2 rentang=5 siku=5
+pose atas: y=0.918 z=0 badan=0 pinggang=0 dada=0 leher=-4 bahu=172
+pose bawah: y=0.893 z=-0.13 badan=84 pinggang=20 dada=20 leher=8 bahu=122
+alur: atas | bawah 2.5 "Bungkuk / Fold" | bawah 1 "Tahan / Hold" | atas 2.5 "Gulung naik / Roll up" | atas 0.7 "Raih / Reach"
+===
+nama: Condong samping
+nama_en: Side bend
+area: lentur
+sampul: kanan
+dosis: 1x per sisi, 12 detik
+dosis_en: 1x per side, 12 seconds
+isyarat: Satu lengan ke atas, condongkan badan ke sisi berlawanan
+isyarat_en: One arm up, bend towards the other side
+kamera: depan
+ulang: 1
+tetap: y=0.918 z=0 badan=0 kaki_x=0.17 kaki_y=0.0715 kaki_z=0 telapak=0 buka=2 siku=8
+pose siap: miring=0 bahu_ka=0 bahu_ki=0 rentang_ka=9 rentang_ki=9
+pose kanan: miring=-28 bahu_ka=0 bahu_ki=0 rentang_ka=172 rentang_ki=36
+pose kiri: miring=28 bahu_ka=0 bahu_ki=0 rentang_ka=36 rentang_ki=172
+alur: siap | kanan 2 "Sisi kanan / Right side" | kanan 12 "Tahan / Hold" | siap 2 "Kembali / Return" | kiri 2 "Sisi kiri / Left side" | kiri 12 "Tahan / Hold" | siap 2 "Kembali / Return"
+===
+nama: Miring leher
+nama_en: Neck side stretch
+area: lentur
+sampul: kanan
+dosis: 1x per sisi, 12 detik
+dosis_en: 1x per side, 12 seconds
+isyarat: Bahu rileks, dekatkan telinga ke bahu
+isyarat_en: Relax your shoulders, bring your ear towards your shoulder
+kamera: depan
+ulang: 1
+tetap: y=0.918 z=0 badan=0 kaki_x=0.13 kaki_y=0.0715 kaki_z=0 telapak=0 buka=2 bahu=0 siku=8 rentang=8
+pose siap: leher_miring=0
+pose kanan: leher_miring=34
+pose kiri: leher_miring=-34
+alur: siap | kanan 2 "Sisi kanan / Right side" | kanan 12 "Tahan / Hold" | siap 2 "Kembali / Return" | kiri 2 "Sisi kiri / Left side" | kiri 12 "Tahan / Hold" | siap 2 "Kembali / Return"
+===
+nama: Raih ke atas sambil duduk
+nama_en: Seated side reach
+area: lentur
+sampul: kanan
+dosis: 1x per sisi, 12 detik
+dosis_en: 1x per side, 12 seconds
+isyarat: Duduk tegak, satu lengan ke atas, condong sedikit
+isyarat_en: Sit tall, one arm up, lean a little to the other side
+kamera: depan
+alat: kursi
+ulang: 1
+tetap: y=0.588 z=-0.36 badan=2 kaki_x=0.13 kaki_y=0.0715 kaki_z=0 telapak=0 buka=5 siku=6 bahu=0
+pose siap: miring=0 rentang_ka=9 rentang_ki=9
+pose kanan: miring=-20 rentang_ka=172 rentang_ki=30
+pose kiri: miring=20 rentang_ka=30 rentang_ki=172
+alur: siap | kanan 2 "Sisi kanan / Right side" | kanan 12 "Tahan / Hold" | siap 2 "Kembali / Return" | kiri 2 "Sisi kiri / Left side" | kiri 12 "Tahan / Hold" | siap 2 "Kembali / Return"
+===
+nama: Putar badan duduk
+nama_en: Seated twist
+area: lentur
+sampul: kanan
+dosis: 1x per sisi, 12 detik
+dosis_en: 1x per side, 12 seconds
+isyarat: Duduk tegak, lengan terbuka, putar badan pelan
+isyarat_en: Sit tall with arms open and turn slowly
+kamera: serong
+alat: kursi
+ulang: 1
+tetap: y=0.588 z=-0.36 badan=2 kaki_x=0.13 kaki_y=0.0715 kaki_z=0 telapak=0 buka=5 siku=6 bahu=90 rentang=84
+pose siap: putar=0 leher_putar=0
+pose kanan: putar=40 leher_putar=18
+pose kiri: putar=-40 leher_putar=-18
+alur: siap | kanan 2 "Sisi kanan / Right side" | kanan 12 "Tahan / Hold" | siap 2 "Kembali / Return" | kiri 2 "Sisi kiri / Left side" | kiri 12 "Tahan / Hold" | siap 2 "Kembali / Return"
+===
+nama: Condong di meja
+nama_en: Table lean
+area: lentur
+sampul: condong
+dosis: 1x, 20 detik
+dosis_en: 1x, 20 seconds
+isyarat: Tangan di tepi meja, mundur, turunkan dada sampai punggung lurus
+isyarat_en: Hands on the table edge, step back, lower your chest until your back is flat
+kamera: samping
+alat: meja
+ulang: 1
+tetap: kaki_x=0.13 kaki_y=0.0715 kaki_z=0.28 telapak=0 buka=2 tangan_x=0.23 tangan_y=0.835 tangan_z=1.16 siku_arah=60 telapaktangan=datar
+pose siap: y=0.915 z=0.30 badan=62 dada=0 leher=-14
+pose condong: y=0.89 z=0.205 badan=88 dada=-3 leher=0
+alur: siap | condong 2.5 "Turunkan dada / Lower chest" | condong 20 "Tahan / Hold" | siap 2 "Kembali / Return"
+===
+nama: Betis di dinding
+nama_en: Wall calf stretch
+area: lentur
+sampul: kanan
+dosis: 1x per sisi, 15 detik
+dosis_en: 1x per side, 15 seconds
+isyarat: Satu kaki ke belakang, tumit menempel lantai, condong ke dinding
+isyarat_en: One foot back, heel down, lean into the wall
+kamera: samping
+alat: dinding
+ulang: 1
+tetap: kaki_x=0.12 kaki_y=0.0715 telapak=0 buka=2 tangan_x=0.20 tangan_y=1.22 tangan_z=0.415 siku_arah=60 telapaktangan=dinding
+pose siap: y=0.918 z=0.02 badan=0 kaki_z_ka=0.02 kaki_z_ki=0.02
+pose kanan: y=0.83 z=-0.16 badan=14 kaki_z_ka=-0.56 kaki_z_ki=0.02
+pose kiri: y=0.83 z=-0.16 badan=14 kaki_z_ka=0.02 kaki_z_ki=-0.56
+alur: siap | kanan 2 "Sisi kanan / Right side" | kanan 15 "Tahan / Hold" | siap 2 "Kembali / Return" | kiri 2 "Sisi kiri / Left side" | kiri 15 "Tahan / Hold" | siap 2 "Kembali / Return"
+===
+nama: Duduk ke tumit
+nama_en: Child's pose
+area: lentur
+sampul: duduk
+dosis: 4x, tahan 6 detik
+dosis_en: 4x, hold 6 seconds
+isyarat: Dari merangkak, dorong pinggul ke tumit, lengan tetap menjangkau
+isyarat_en: From all fours, push your hips to your heels and keep reaching
+kamera: samping
+alat: matras
+ulang: 4
+tetap: jangkar=lutut y=0.065 z=0 buka=4 kakibebas=1 telapak=68 tangan_x=0.21 tangan_y=0.078 tangan_z=0.53 siku_arah=50 telapaktangan=datar
+pose merangkak: badan=86 pinggul=86 lutut=90 leher=-8
+pose duduk: badan=84 pinggul=138 lutut=146 leher=8
+alur: merangkak | duduk 2.5 "Mundur / Sit back" | duduk 6 "Tahan / Hold" | merangkak 2.5 "Kembali / Return"
+===
+nama: Peluk lutut
+nama_en: Knees to chest
+area: lentur
+sampul: peluk
+dosis: 3x, tahan 8 detik
+dosis_en: 3x, hold 8 seconds
+isyarat: Tarik kedua lutut ke dada, punggung bawah rileks
+isyarat_en: Draw both knees to your chest and relax your lower back
+kamera: samping
+alat: matras
+ulang: 3
+tetap: y=0.097 z=0 badan=-90 leher=-10 kepala=12 buka=4 siku_arah=20 telapaktangan=datar
+pose siap: pinggul=50 lutut=101 telapak=0 tangan_x=0.30 tangan_y=0.08 tangan_z=0.02
+pose peluk: pinggul=126 lutut=138 telapak=-50 tangan_x=0.13 tangan_y=0.475 tangan_z=-0.10
+alur: siap | peluk 2.5 "Tarik / Draw in" | peluk 8 "Tahan / Hold" | siap 2.5 "Lepas / Release"
+===
+nama: Angkat kaki berbaring
+nama_en: Lying leg raise stretch
+area: lentur
+sampul: kanan
+dosis: 1x per sisi, 15 detik
+dosis_en: 1x per side, 15 seconds
+isyarat: Angkat satu kaki lurus semampunya, kaki lain tetap di lantai
+isyarat_en: Raise one straight leg as far as is comfortable, keep the other down
+kamera: samping
+alat: matras
+ulang: 1
+tetap: y=0.097 z=0 badan=-90 leher=-10 kepala=12 buka=4 kakibebas=1 telapak=0 bahu=0 rentang=14 siku=4
+pose siap: pinggul_ka=1 lutut_ka=2 pinggul_ki=1 lutut_ki=2
+pose kanan: pinggul_ka=78 lutut_ka=8 pinggul_ki=1 lutut_ki=2
+pose kiri: pinggul_ka=1 lutut_ka=2 pinggul_ki=78 lutut_ki=8
+alur: siap | kanan 2.5 "Sisi kanan / Right side" | kanan 15 "Tahan / Hold" | siap 2.5 "Kembali / Return" | kiri 2.5 "Sisi kiri / Left side" | kiri 15 "Tahan / Hold" | siap 2.5 "Kembali / Return"
+===
+nama: Lipat ke depan duduk
+nama_en: Seated forward fold
+area: lentur
+sampul: lipat
+dosis: 3x, tahan 8 detik
+dosis_en: 3x, hold 8 seconds
+isyarat: Duduk dengan kaki lurus, bungkuk pelan meraih ujung kaki
+isyarat_en: Sit with legs long, fold slowly towards your toes
+kamera: samping
+alat: matras
+ulang: 3
+tetap: y=0.143 z=0 buka=3 kakibebas=1 telapak=0 lutut=4 rentang=3 siku=5
+pose siap: badan=-2 pinggang=0 dada=0 leher=0 pinggul=84.5 bahu=85
+pose lipat: badan=30 pinggang=18 dada=20 leher=14 pinggul=116.5 bahu=142
+alur: siap | lipat 3 "Bungkuk / Fold" | lipat 8 "Tahan / Hold" | siap 2.5 "Tegak / Sit up"
+===
+nama: Angkat dada telungkup
+nama_en: Prone press-up
+area: lentur
+sampul: atas
+dosis: 4x, tahan 4 detik
+dosis_en: 4x, hold 4 seconds
+isyarat: Dorong pelan dan angkat dada, pinggul tetap di lantai
+isyarat_en: Press gently and lift your chest, hips stay down
+kamera: samping
+alat: matras
+ulang: 4
+tetap: jangkar=panggul y=0.137 z=0 pinggul=0 lutut=0 buka=3 kakibebas=1 telapak=72 tangan_x=0.27 tangan_y=0.078 tangan_z=0.36 siku_arah=80 telapaktangan=datar
+pose bawah: badan=90 pinggang=0 dada=0 leher=-6 kepala=-6
+pose atas: badan=84 pinggang=-20 dada=-24 leher=-8 kepala=-4
+alur: bawah | atas 2.5 "Angkat dada / Lift chest" | atas 4 "Tahan / Hold" | bawah 2.5 "Turun / Lower"
