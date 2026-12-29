@@ -1,4 +1,4 @@
-versi: 1
+versi: 2
 ===
 rutinitas: Calisthenics pemula
 nama_en: Beginner calisthenics
@@ -37,6 +37,13 @@ ket: Gerakan lantai yang pelan dan tenang.
 ket_en: Slow, quiet moves on the floor.
 jeda: 6
 isi: Lipat ke depan duduk 3 | Duduk ke tumit 4 | Angkat dada telungkup 3 | Angkat kaki berbaring | Peluk lutut 3
+===
+rutinitas: Pergelangan tangan
+nama_en: Wrist care
+ket: Untuk tangan yang lama mengetik atau memegang ponsel.
+ket_en: For hands that type or hold a phone all day.
+jeda: 6
+isi: Tekuk pergelangan 6 | Putar pergelangan 6 | Balik telapak 8 | Kepal dan buka 10 | Telapak bertemu 3
 ===
 nama: Incline push-up
 area: atas
@@ -94,10 +101,9 @@ isyarat_en: Lift your hips until shoulders, hips and knees line up
 kamera: samping
 alat: matras
 ulang: 12
-tetap: jangkar=bahu y=0.116 z=-0.45 kaki_x=0.13 kaki_y=0.0715 kaki_z=0.34 telapak=0 buka=4
-tetap: tangan_x=0.34 tangan_y=0.079 tangan_z=0.02 siku_arah=10 telapaktangan=datar
-pose bawah: badan=-90 dada=0 leher=-8 kepala=9
-pose atas: badan=-117 dada=2 leher=23 kepala=3
+tetap: jangkar=bahu y=0.116 z=-0.465 kaki_x=0.13 kaki_y=0.0765 kaki_z=0.34 telapak=0 buka=4 tangan_x=0.34 tangan_y=0.079 tangan_z=0.02 siku_arah=10 telapaktangan=datar
+pose bawah: badan=-90.75 dada=0.5 leher=-8 kepala=9
+pose atas: badan=-117 dada=2 leher=23 kepala=4.125
 alur: bawah | atas 2 "Angkat / Lift" | atas 1 "Tahan / Hold" | bawah 2 "Turun / Lower" | bawah 0.5 "Siap / Ready"
 ===
 nama: Seated knee lift
@@ -110,8 +116,7 @@ isyarat_en: Hands beside your hips, legs long, lift one leg, hold for 2 seconds
 kamera: samping
 alat: matras
 ulang: 5
-tetap: y=0.137 z=0 badan=-16 pinggang=3 leher=9 buka=4 kakibebas=1 telapak=0
-tetap: tangan_x=0.30 tangan_y=0.07 tangan_z=-0.16 siku_arah=80 telapaktangan=datar
+tetap: y=0.137 z=0 badan=-19.75 pinggang=3 leher=9 buka=4 kakibebas=1 telapak=0 tangan_x=0.3 tangan_y=0.075 tangan_z=-0.16 siku_arah=80 telapaktangan=datar
 pose siap: pinggul_ka=70.5 lutut_ka=1 pinggul_ki=70.5 lutut_ki=1
 pose kanan: pinggul_ka=106 lutut_ka=42 pinggul_ki=70.5 lutut_ki=1
 pose kiri: pinggul_ka=70.5 lutut_ka=1 pinggul_ki=106 lutut_ki=42
@@ -126,10 +131,9 @@ isyarat_en: Hold on for support, heels up, toes stay down
 kamera: samping
 alat: dinding
 ulang: 15
-tetap: jangkar=kaki badan=0 pinggul=0 lutut=0 buka=2
-tetap: tangan_x=0.20 tangan_z=0.415 siku_arah=70 telapaktangan=dinding
-pose bawah: y=0.0715 z=0 telapak=0 tangan_y=1.20
-pose atas: y=0.128 z=0.0526 telapak=32 tangan_y=1.20
+tetap: jangkar=kaki badan=0.75 pinggul=0 lutut=0 buka=2 tangan_x=0.2 tangan_z=0.38 siku_arah=70 telapaktangan=dinding tangan_y=1.2
+pose bawah: y=0.079 z=0 telapak=-7.5
+pose atas: y=0.128 z=0.0526 telapak=30.5
 alur: bawah | atas 1.5 "Naik / Raise" | atas 1 "Tahan / Hold" | bawah 2 "Turun / Lower" | bawah 0.4 "Siap / Ready"
 ===
 nama: Jalan di tempat
@@ -287,8 +291,8 @@ alat: kursi
 ulang: 1
 tetap: y=0.588 z=-0.36 badan=2 kaki_x=0.13 kaki_y=0.0715 kaki_z=0 telapak=0 buka=5 siku=6 bahu=90 rentang=84
 pose siap: putar=0 leher_putar=0
-pose kanan: putar=40 leher_putar=18
-pose kiri: putar=-40 leher_putar=-18
+pose kanan: putar=35 leher_putar=18
+pose kiri: putar=-35 leher_putar=-18
 alur: siap | kanan 2 "Sisi kanan / Right side" | kanan 12 "Tahan / Hold" | siap 2 "Kembali / Return" | kiri 2 "Sisi kiri / Left side" | kiri 12 "Tahan / Hold" | siap 2 "Kembali / Return"
 ===
 nama: Condong di meja
@@ -318,10 +322,10 @@ isyarat_en: One foot back, heel down, lean into the wall
 kamera: samping
 alat: dinding
 ulang: 1
-tetap: kaki_x=0.12 kaki_y=0.0715 telapak=0 buka=2 tangan_x=0.20 tangan_y=1.22 tangan_z=0.415 siku_arah=60 telapaktangan=dinding
-pose siap: y=0.918 z=0.02 badan=0 kaki_z_ka=0.02 kaki_z_ki=0.02
-pose kanan: y=0.83 z=-0.16 badan=14 kaki_z_ka=-0.56 kaki_z_ki=0.02
-pose kiri: y=0.83 z=-0.16 badan=14 kaki_z_ka=0.02 kaki_z_ki=-0.56
+tetap: kaki_x=0.1388 kaki_y=0.0765 telapak=4.5 buka=2 tangan_x=0.2 tangan_y=1.22 tangan_z=0.38 siku_arah=60 telapaktangan=dinding
+pose siap: y=0.9405 z=0.02 badan=0 kaki_z_ka=0.02 kaki_z_ki=0.02
+pose kanan: y=0.83 z=-0.16 badan=14 kaki_z_ka=-0.59 kaki_z_ki=0.02
+pose kiri: y=0.83 z=-0.16 badan=14 kaki_z_ka=0.02 kaki_z_ki=-0.59
 alur: siap | kanan 2 "Sisi kanan / Right side" | kanan 15 "Tahan / Hold" | siap 2 "Kembali / Return" | kiri 2 "Sisi kiri / Left side" | kiri 15 "Tahan / Hold" | siap 2 "Kembali / Return"
 ===
 nama: Duduk ke tumit
@@ -335,9 +339,9 @@ isyarat_en: From all fours, push your hips to your heels and keep reaching
 kamera: samping
 alat: matras
 ulang: 4
-tetap: jangkar=lutut y=0.065 z=0 buka=4 kakibebas=1 telapak=68 tangan_x=0.21 tangan_y=0.078 tangan_z=0.53 siku_arah=50 telapaktangan=datar
-pose merangkak: badan=86 pinggul=86 lutut=90 leher=-8
-pose duduk: badan=84 pinggul=138 lutut=146 leher=8
+tetap: jangkar=lutut y=0.065 z=0 buka=9 kakibebas=1 telapak=77 tangan_x=0.21 tangan_y=0.078 tangan_z=0.53 siku_arah=50 telapaktangan=datar
+pose merangkak: badan=86 pinggul=90 lutut=90 leher=-8
+pose duduk: badan=82.5 pinggul=130 lutut=138 leher=8
 alur: merangkak | duduk 2.5 "Mundur / Sit back" | duduk 6 "Tahan / Hold" | merangkak 2.5 "Kembali / Return"
 ===
 nama: Peluk lutut
@@ -351,10 +355,12 @@ isyarat_en: Draw both knees to your chest and relax your lower back
 kamera: samping
 alat: matras
 ulang: 3
-tetap: y=0.097 z=0 badan=-90 leher=-10 kepala=12 buka=4 siku_arah=20 telapaktangan=datar
-pose siap: pinggul=50 lutut=101 telapak=0 tangan_x=0.30 tangan_y=0.08 tangan_z=0.02
-pose peluk: pinggul=126 lutut=138 telapak=-50 tangan_x=0.13 tangan_y=0.475 tangan_z=-0.10
-alur: siap | peluk 2.5 "Tarik / Draw in" | peluk 8 "Tahan / Hold" | siap 2.5 "Lepas / Release"
+tetap: y=0.097 z=0.015 badan=-90 leher=-10 kepala=12 buka=2 siku_arah=17 telapaktangan=datar
+pose siap: pinggul=50 lutut=101 telapak=-1.5 tangan_x=0.3 tangan_y=0.08 tangan_z=0.02
+pose peluk: pinggul=130 lutut=140 telapak=-50 tangan_x=0.19 tangan_y=0.495 tangan_z=-0.1
+pose lewat1: pinggul=118.8 lutut=140.54 telapak=-43.21 tangan_x=0.2429 tangan_y=0.4769 tangan_z=-0.0832
+pose lewat2: pinggul=118.8 lutut=140.54 telapak=-43.21 tangan_x=0.2429 tangan_y=0.4769 tangan_z=-0.0832
+alur: siap | peluk 2.5 "Tarik / Draw in" lewat lewat1@0.86 | peluk 8 "Tahan / Hold" | siap 2.5 "Lepas / Release" lewat lewat2@0.14
 ===
 nama: Angkat kaki berbaring
 nama_en: Lying leg raise stretch
@@ -384,9 +390,9 @@ isyarat_en: Sit with legs long, fold slowly towards your toes
 kamera: samping
 alat: matras
 ulang: 3
-tetap: y=0.143 z=0 buka=3 kakibebas=1 telapak=0 lutut=4 rentang=3 siku=5
+tetap: y=0.173 z=0 buka=3 kakibebas=1 telapak=4.875 lutut=6 rentang=3 siku=5
 pose siap: badan=-2 pinggang=0 dada=0 leher=0 pinggul=84.5 bahu=85
-pose lipat: badan=30 pinggang=18 dada=20 leher=14 pinggul=116.5 bahu=142
+pose lipat: badan=5 pinggang=25.75 dada=29.25 leher=16 pinggul=91.5 bahu=140
 alur: siap | lipat 3 "Bungkuk / Fold" | lipat 8 "Tahan / Hold" | siap 2.5 "Tegak / Sit up"
 ===
 nama: Angkat dada telungkup
@@ -400,7 +406,92 @@ isyarat_en: Press gently and lift your chest, hips stay down
 kamera: samping
 alat: matras
 ulang: 4
-tetap: jangkar=panggul y=0.137 z=0 pinggul=0 lutut=0 buka=3 kakibebas=1 telapak=72 tangan_x=0.27 tangan_y=0.078 tangan_z=0.36 siku_arah=80 telapaktangan=datar
-pose bawah: badan=90 pinggang=0 dada=0 leher=-6 kepala=-6
-pose atas: badan=84 pinggang=-20 dada=-24 leher=-8 kepala=-4
+tetap: jangkar=panggul y=0.167 z=0 pinggul=0 lutut=0 buka=3 kakibebas=1 telapak=76.875 tangan_x=0.27 tangan_y=0.078 tangan_z=0.34 siku_arah=80 telapaktangan=datar badan=81
+pose bawah: pinggang=0 dada=0 leher=-6 kepala=-6
+pose atas: pinggang=-14 dada=-16 leher=-8 kepala=-4
 alur: bawah | atas 2.5 "Angkat dada / Lift chest" | atas 4 "Tahan / Hold" | bawah 2.5 "Turun / Lower"
+===
+nama: Tekuk pergelangan
+nama_en: Wrist bend
+area: pergelangan
+fokus: tangan
+sampul: atas
+dosis: 6x
+dosis_en: 6x
+isyarat: Siku menekuk, telapak menghadap bawah, gerakkan tangan turun lalu naik
+isyarat_en: Elbows bent, palms down, move your hands down, then up
+dasar: duduk
+ulang: 6
+tetap: siku=90 bahu=12 tangan_putar=80
+pose lurus: tangan_tekuk=0
+pose bawah: tangan_tekuk=60
+pose atas: tangan_tekuk=-60
+alur: lurus | bawah 1.5 "Turun / Down" | bawah 2 "Tahan / Hold" | atas 2 "Naik / Up" | atas 2 "Tahan / Hold" | lurus 1.5 "Kembali / Return"
+===
+nama: Putar pergelangan
+nama_en: Wrist circles
+area: pergelangan
+fokus: tangan
+sampul: samping
+dosis: 6x
+dosis_en: 6x
+isyarat: Putar kedua tangan pelan, lengan tetap diam
+isyarat_en: Circle both hands slowly, keep your arms still
+dasar: duduk
+ulang: 6
+irama: rata
+tetap: siku=95 bahu=25 tangan_putar=60
+pose bawah: tangan_tekuk=40 tangan_miring=0
+pose samping: tangan_tekuk=0 tangan_miring=26
+pose atas: tangan_tekuk=-40 tangan_miring=0
+pose dalam: tangan_tekuk=0 tangan_miring=-16
+alur: bawah | samping 1 "Putar / Circle" | atas 1 "Putar / Circle" | dalam 1 "Putar / Circle" | bawah 1 "Putar / Circle"
+===
+nama: Balik telapak
+nama_en: Palm turns
+area: pergelangan
+fokus: tangan
+sampul: atas
+dosis: 8x
+dosis_en: 8x
+isyarat: Siku dekat badan, balik telapak ke atas lalu ke bawah
+isyarat_en: Elbows near your sides, turn your palms up, then down
+dasar: duduk
+ulang: 8
+tetap: siku=90 bahu=8
+pose bawah: tangan_putar=80
+pose atas: tangan_putar=-80
+alur: bawah | atas 1.5 "Telapak ke atas / Palms up" | atas 1 "Tahan / Hold" | bawah 1.5 "Telapak ke bawah / Palms down" | bawah 1 "Tahan / Hold"
+===
+nama: Kepal dan buka
+nama_en: Fist and open
+area: pergelangan
+fokus: tangan
+sampul: kepal
+dosis: 10x
+dosis_en: 10x
+isyarat: Kepalkan tangan, lalu buka jari lebar
+isyarat_en: Make a fist, then open your fingers
+dasar: duduk
+ulang: 10
+tetap: siku=80 bahu=30 tangan_putar=30
+pose buka: kepal=0
+pose kepal: kepal=100
+alur: buka | kepal 1 "Kepal / Fist" | kepal 1.5 "Tahan / Hold" | buka 1 "Buka / Open" | buka 1 "Tahan / Hold"
+===
+nama: Telapak bertemu
+nama_en: Prayer stretch
+area: pergelangan
+sampul: turun
+fokus: tangan
+dosis: 3x, tahan 8 detik
+dosis_en: 3x, hold 8 seconds
+isyarat: Rapatkan telapak di depan dada, turunkan sampai terasa regangan
+isyarat_en: Press your palms together, lower them until you feel a stretch
+kamera: serong
+alat: kursi
+ulang: 3
+tetap: y=0.603 z=-0.36 badan=2 kaki_x=0.13 kaki_y=0.0765 kaki_z=0 telapak=12 buka=5 tangan_x=0.0825 siku_arah=5 telapaktangan=temu tangan_z=-0.1
+pose siap: tangan_y=1.02
+pose turun: tangan_y=0.92
+alur: siap | turun 2.5 "Turun / Lower" | turun 8 "Tahan / Hold" | siap 2 "Kembali / Return"
